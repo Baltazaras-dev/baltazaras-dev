@@ -18,6 +18,10 @@ focus       Linux · Networking · IaC (Ansible) · Kubernetes
 ### Core Stack
 `Linux` · `Podman` · `Docker` · `systemd` · `Python` · `Bash` · `Caddy` · `WireGuard` · `MariaDB / SQL` · `Grafana` · `Git` · `TypeScript` · `Neovim`
 
+### Featured Repos
+- **[fedora-quadlet-homelab](https://github.com/Baltazaras-dev/fedora-quadlet-homelab)** — Replicable rootless Podman Quadlets behind Caddy internal TLS, portable RAPL/hwmon telemetry (`MariaDB` + `Grafana`), circuit-breaker watchdog, and pure-SRE MCP server.
+- **[fedora-workstation](https://github.com/Baltazaras-dev/fedora-workstation)** — Modular Fedora DevOps dotfiles (`zsh`, `tmux`, `nvim`, `alacritty`, `yazi`, `vscode`), 3-lane browser privacy isolation, Flatpak sandboxing, and auditable host hardening.
+
 ---
 
 [LinkedIn](https://linkedin.com/in/baltazaras)
